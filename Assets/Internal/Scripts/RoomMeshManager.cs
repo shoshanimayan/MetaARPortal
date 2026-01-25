@@ -80,7 +80,7 @@ public class RoomMeshManager : MonoBehaviour
         }
         if (posFound)
         {
-            Vector3 RandomPosOffSet = (outputPos + outputNorm * -0.5f)+ (Vector3.up*1.5f);
+            Vector3 RandomPosOffSet = (outputPos + outputNorm * -0.5f)+ (Vector3.up*1f);
             
             return RandomPosOffSet;
         }
